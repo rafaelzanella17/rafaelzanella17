@@ -22,7 +22,7 @@ No `clinix-qa` (desde nov/2026), uso Claude Code com as mesmas exigências de qu
   [gate de CI](https://github.com/clinix-org/clinix-qa/blob/develop/.github/workflows/quality.yml).
 - **Merge sempre humano:** o agente abre a PR, o gate de CI confere (hooks, documentação, gitleaks) e a decisão
   de merge é de uma pessoa.
-- **Jira e Qase com OK humano:** o agente redige o bug, mas o card só é criado no Jira depois que eu confirmo;
+- **Jira com OK humano, Qase como espelho:** o agente redige o bug, mas o card só é criado no Jira depois que eu confirmo;
   casos e execuções são espelhados no Qase, e o repositório continua sendo a fonte.
 
 ## Em evolução
