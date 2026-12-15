@@ -28,7 +28,7 @@ No `clinix-qa` (desde nov/2026), uso Claude Code com as mesmas exigências de qu
 ## Em evolução
 
 - **dez/2026 – jan/2027:** testes de contrato OpenAPI (`ajv`), acessibilidade (`axe-core`) e smoke de
-  performance (`k6`) entrando na suíte do `clinix-qa`.
+  performance (`k6`) planejados para a suíte do `clinix-qa`.
 - **2027:** publicação de um template open source de governança de agentes de IA para QA e conclusão de Análise e
   Desenvolvimento de Sistemas (UCS).
 
